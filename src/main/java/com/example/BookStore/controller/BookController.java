@@ -72,4 +72,5 @@ public class BookController {
 		myBookService.saveMyBooks(mb);
 		return "redirect:/myBooks";
 	}
+	
 }
